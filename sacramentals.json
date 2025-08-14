@@ -1,0 +1,26 @@
+[
+  {
+    "id": "holy_water",
+    "name": "Holy Water",
+    "category": "Blessing",
+    "image": "assets/holy_water.png",
+    "icon": "icons/blessing.png",
+    "description": "Water blessed by a priest, used for blessings and protection."
+  },
+  {
+    "id": "rosary",
+    "name": "Rosary",
+    "category": "Prayer",
+    "image": "assets/rosary.png",
+    "icon": "icons/prayer.png",
+    "description": "Prayer beads for meditating on the Mysteries of Christ and the Virgin Mary."
+  },
+  {
+    "id": "scapular",
+    "name": "Scapular",
+    "category": "Devotional",
+    "image": "assets/scapular.png",
+    "icon": "icons/devotional.png",
+    "description": "A small devotional garment signifying dedication and a call to Christian living."
+  }
+]
